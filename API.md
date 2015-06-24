@@ -9,7 +9,6 @@ if plugin:
   #bbox = BoundingBox(-180, -85.05, 180, 85.05)
   layerdef = TileLayerDefinition(u"title", u"attribution", "http://example.com/xyz/{z}/{x}/{y}.png", zmin=1, zmax=18)
   plugin.addTileLayer(layerdef)
-
 else:
   from PyQt4.QtGui import QMessageBox
   QMessageBox.warning(None,
