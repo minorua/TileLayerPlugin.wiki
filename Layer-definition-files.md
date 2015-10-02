@@ -13,6 +13,7 @@
 | [GSI Tiles](http://portal.cyberjapan.jp/help/development/ichiran.html) (地理院タイル) | https://gist.github.com/minorua/7654132 |
 
 **South Africa**
+
 | Name | URL |
 | --- | --- |
 | NGI Tiles | https://gist.github.com/Firefishy/382a575dc40f554192d7 |
